@@ -797,3 +797,7 @@ section { position: relative; }
 .nav-inner { max-width: 1280px; }
 .nav-links { gap: clamp(12px, 1.35vw, 18px); }
 .nav-links a { letter-spacing: 0.14em; }
+
+/* Trademark mark: sits tight to the name instead of inheriting the nav's
+   wide letter-spacing, which would leave it floating like a separate word. */
+.tm { font-size: 0.72em; letter-spacing: 0; margin-left: -0.06em; vertical-align: 0.22em; }

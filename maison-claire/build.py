@@ -43,7 +43,7 @@ NAVLINKS = [
     ("WonderWomen", "/wonderwomen"),
     ("About", "/about"),
     ("Contact", "/contact"),
-    ("Lumi Grid", "https://lumigrid.app"),
+    ("LumiGrid<span class=\"tm\">&trade;</span>", "https://lumigrid.app"),
 ]
 
 def nav(active):
