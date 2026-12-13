@@ -751,7 +751,7 @@ section { position: relative; }
    mobile menu earlier so the CTA never wraps. */
 .nav-links { gap: clamp(15px, 1.7vw, 26px); }
 .nav-links a, .nav-cta { white-space: nowrap; }
-@media (max-width: 1080px) {
+@media (max-width: 1220px) {
   .nav-cta { display: none; }
   .nav-links {
     position: absolute; top: 100%; left: 0; right: 0;
@@ -791,3 +791,9 @@ section { position: relative; }
 .ww-sr-eyebrow { letter-spacing: 0.15em; }
 @media (max-width: 1000px) { .ww-grid { grid-template-columns: 1fr; } }
 .ww-sun { width: clamp(150px, 18vw, 224px); margin-bottom: 14px; }
+
+/* Seven nav links: give the bar a little more room and tighten the link
+   spacing, rather than shrinking the logo or the CTA. */
+.nav-inner { max-width: 1280px; }
+.nav-links { gap: clamp(12px, 1.35vw, 18px); }
+.nav-links a { letter-spacing: 0.14em; }

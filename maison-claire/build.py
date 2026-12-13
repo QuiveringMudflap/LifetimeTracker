@@ -43,11 +43,15 @@ NAVLINKS = [
     ("WonderWomen", "/wonderwomen"),
     ("About", "/about"),
     ("Contact", "/contact"),
+    ("Lumi Grid", "https://lumigrid.app"),
 ]
 
 def nav(active):
     parts = []
     for label, url in NAVLINKS:
+        if url.startswith("http"):            # separate site: open beside this one
+            parts.append(f'<a href="{url}" target="_blank" rel="noopener">{label}</a>')
+            continue
         cls = ' class="active"' if url == active else ''
         parts.append(f'<a href="{url}"{cls}>{label}</a>')
     items = "".join(parts)
