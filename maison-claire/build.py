@@ -13,7 +13,7 @@ import os, time, math
 VER = str(int(time.time()))  # cache-buster, bumped every build
 BASE = "https://maisonclaire-mauve.vercel.app"
 OG = BASE + "/og.jpg"
-EMAIL = "booking@MaisonClaireHealing.com"
+EMAIL = "hello@MaisonClaireHealing.com"
 # Web3Forms access key registered to EMAIL. Empty -> forms fall back to a
 # pre-filled email draft. Paste the free key here to enable automatic sending.
 FORM_ACCESS_KEY = "9aeb12de-1e7e-406d-a737-f719e657739d"
@@ -1091,7 +1091,7 @@ contact_body = f"""<section class="page-photo-hero" style="background-image:line
 </section>"""
 contact_ld = '{"@context":"https://schema.org","@type":"ContactPage","name":"Contact Maison Claire Healing","mainEntity":{"@type":"HealthAndBeautyBusiness","name":"Maison Claire Healing","email":"%s","areaServed":"Bowen Island, British Columbia","url":"%s"}}' % (EMAIL, BASE)
 page("contact", "Contact | Maison Claire Healing, Bowen Island",
-     "Contact Stanislava at Maison Claire Healing. Email booking@MaisonClaireHealing.com to request a consultation. Bowen Island, in-person and online.",
+     "Contact Stanislava at Maison Claire Healing. Email hello@MaisonClaireHealing.com to request a consultation. Bowen Island, in-person and online.",
      contact_body, "/contact", contact_ld)
 
 # ---------------------------------------------------------------- sitemap + robots
